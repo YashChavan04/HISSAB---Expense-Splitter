@@ -1,11 +1,4 @@
-// ======================================
-// HISAAB - GROUP EXPENSE MANAGER
-// ======================================
-
-
-// ======================================
 // DOM ELEMENTS
-// ======================================
 
 const groupSelect = document.getElementById("groupSelect");
 
@@ -22,10 +15,7 @@ const noGroupMessage = document.getElementById("noGroupMessage");
 const sections = document.querySelectorAll(".page-section");
 const navLinks = document.querySelectorAll(".nav-link");
 
-
-// ======================================
 // APPLICATION DATA
-// ======================================
 
 let groups = JSON.parse(localStorage.getItem("hisaab_groups")) || [];
 
@@ -39,12 +29,7 @@ let profileName = localStorage.getItem("hisaab_profile_name") || "User";
 
 let currentSection = "dashboard";
 
-
-// ======================================
 // PROFILE
-// ======================================
-
-// Clicking the profile area allows the user to update their name.
 
 document.querySelector(".account").addEventListener("click", () => {
 
@@ -67,10 +52,7 @@ document.querySelector(".account").addEventListener("click", () => {
 
 });
 
-
-// ======================================
 // HELPER FUNCTIONS
-// ======================================
 
 function saveData() {
 
@@ -144,10 +126,7 @@ function closeModal(modal) {
 
 }
 
-
-// ======================================
 // MODAL CLOSE BUTTONS
-// ======================================
 
 document.querySelectorAll("[data-close]").forEach(button => {
 
@@ -172,10 +151,7 @@ document.querySelectorAll(".modal").forEach(modal => {
 
 });
 
-
-// ======================================
 // NAVIGATION
-// ======================================
 
 navLinks.forEach(link => {
 
@@ -210,10 +186,7 @@ navLinks.forEach(link => {
 
 });
 
-
-// ======================================
 // GROUP MANAGEMENT
-// ======================================
 
 document.getElementById("newGroupBtn").addEventListener("click", () => {
 
@@ -281,10 +254,7 @@ groupForm.addEventListener("submit", function(event) {
 
 });
 
-
-// ======================================
 // GROUP SELECTION
-// ======================================
 
 groupSelect.addEventListener("change", function() {
 
@@ -326,10 +296,7 @@ function renderGroups() {
 
 }
 
-
-// ======================================
 // MEMBER MANAGEMENT
-// ======================================
 
 document.getElementById("addMemberBtn").addEventListener("click", () => {
 
@@ -474,10 +441,7 @@ function renderMembers() {
 
 }
 
-
-// ======================================
 // EXPENSE MANAGEMENT
-// ======================================
 
 document.getElementById("addExpenseBtn").addEventListener("click", () => {
 
@@ -590,10 +554,7 @@ function openExpenseModal(expense = null) {
 
 }
 
-
-// ======================================
 // SAVE EXPENSE
-// ======================================
 
 expenseForm.addEventListener("submit", function(event) {
 
@@ -701,10 +662,7 @@ expenseForm.addEventListener("submit", function(event) {
 
 });
 
-
-// ======================================
 // EDIT EXPENSE
-// ======================================
 
 function editExpense(expenseId) {
 
@@ -722,10 +680,8 @@ function editExpense(expenseId) {
 
 }
 
-
-// ======================================
 // DELETE EXPENSE
-// ======================================
+
 
 function deleteExpense(expenseId) {
 
@@ -745,10 +701,8 @@ function deleteExpense(expenseId) {
 
 }
 
-
-// ======================================
 // RENDER EXPENSES
-// ======================================
+
 
 function renderExpenses() {
 
@@ -825,10 +779,8 @@ function renderExpenses() {
 
 }
 
-
-// ======================================
 // SETTLEMENT CALCULATION
-// ======================================
+
 
 function calculateSettlements() {
 
@@ -951,10 +903,7 @@ function calculateSettlements() {
 
 }
 
-
-// ======================================
 // DISPLAY SETTLEMENTS
-// ======================================
 
 function renderSettlements() {
 
@@ -1025,10 +974,8 @@ function renderSettlements() {
 
 }
 
-
-// ======================================
 // DASHBOARD
-// ======================================
+
 
 function renderDashboard() {
 
@@ -1058,9 +1005,8 @@ function renderDashboard() {
 }
 
 
-// ======================================
 // CATEGORY BREAKDOWN
-// ======================================
+
 
 function renderCategoryChart() {
 
@@ -1129,10 +1075,8 @@ function renderCategoryChart() {
 
 }
 
-
-// ======================================
 // RECENT EXPENSES
-// ======================================
+
 
 function renderRecentExpenses() {
 
@@ -1183,10 +1127,8 @@ function renderRecentExpenses() {
 
 }
 
-
-// ======================================
 // APPLICATION RENDERING
-// ======================================
+
 
 function renderApp() {
 
@@ -1252,9 +1194,8 @@ function renderApp() {
 }
 
 
-// ======================================
 // INITIALIZE APPLICATION
-// ======================================
+
 
 if (!groups.some(group => String(group.id) === String(activeGroupId))) {
 
