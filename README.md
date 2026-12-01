@@ -11,6 +11,15 @@ A simple group expense management application that helps users track shared expe
 - Dashboard with expense summaries.
 - Persistent data storage using LocalStorage.
 
+### Settle Up Algorithm
+HISAAB calculates each member's balance by subtracting their equal share from the amount they paid. For example, if four members spend ₹3,500, each person's share is ₹875. If A pays ₹2,000, B pays ₹1,000, C pays ₹500 and D pays ₹0, the suggested settlements are:
+
+- D → A: ₹875
+- C → A: ₹250
+- C → B: ₹125
+
+This minimizes the number of transactions needed to settle the expenses.
+
 ### Tech Stack
 - HTML5
 - CSS3
